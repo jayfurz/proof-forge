@@ -1,0 +1,9 @@
+{"plugins": [],
+ "package": "ProofForge",
+ "options": {"autoImplicit": false},
+ "name": "ProofForge",
+ "isModule": false,
+ "importArts":
+ {"ProofForge.Basic":
+  ["/mnt/data/code/proof-forge/.lake/build/lib/lean/ProofForge/Basic.olean"]},
+ "dynlibs": []}

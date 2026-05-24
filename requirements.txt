@@ -1,0 +1,2 @@
+# ProofForge Runtime Requirements
+pytest>=8.0

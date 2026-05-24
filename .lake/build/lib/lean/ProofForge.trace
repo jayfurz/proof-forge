@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["080f0a124fad5e68.olean"],
+  "i": "42f7f35a6b2989e8.ilean",
+  "c": "2325f3811715dc14.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/mnt/data/code/proof-forge/.lake/build/lib/lean /home/justin/.local/lean/bin/lean /mnt/data/code/proof-forge/ProofForge.lean -o /mnt/data/code/proof-forge/.lake/build/lib/lean/ProofForge.olean -i /mnt/data/code/proof-forge/.lake/build/lib/lean/ProofForge.ilean -c /mnt/data/code/proof-forge/.lake/build/ir/ProofForge.c --setup /mnt/data/code/proof-forge/.lake/build/ir/ProofForge.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["ProofForge:deps",
+   [["deps",
+     [["ProofForge/ProofForge:extraDep",
+       [["@ProofForge:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["ProofForge.Basic transitive imports (legacy)", "00000000000006bb"],
+        ["ProofForge.Basic:importAllArts", "d42a6e1313d58182"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.29.1, commit f72c35b3f637c8c6571d353742168ab66cc22c00",
+   "fa77a35a41db35c0"],
+  ["/mnt/data/code/proof-forge/ProofForge.lean", "fd6a1a4de4f4ddbb"],
+  ["options", [["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: ProofForge", "d89bc911a1f20935"],
+  ["Package.id?: (some ProofForge)", "013fd520d221fd6d"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "2ac030e82cedb8fa"}

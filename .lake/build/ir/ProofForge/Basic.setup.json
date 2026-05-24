@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "ProofForge",
+ "options": {"autoImplicit": false},
+ "name": "ProofForge.Basic",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

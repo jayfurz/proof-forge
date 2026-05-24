@@ -1,0 +1,28 @@
+proof-forge/
+├── lakefile.lean              # Lake project config
+├── lean-toolchain             # Pinned Lean version
+├── ProofForge/
+│   ├── Basic.lean             # Support theorems
+│   └── ProofForge.lean        # Module root
+├── Problems/
+│   ├── ReverseReverse.lean    # List reverse twice = original
+│   ├── NatAddZero.lean        # n + 0 = n
+│   ├── LengthAppend.lean      # len(a ++ b) = len(a) + len(b)
+│   ├── AddComm.lean           # a + b = b + a
+│   └── MapId.lean             # map id = id
+├── agent/
+│   ├── __init__.py
+│   ├── main.py                # CLI + solve loop
+│   ├── lean_runner.py         # Lean 4 runner + parser
+│   ├── prompts.py             # LLM prompt templates
+│   ├── models.py              # LLM client abstraction
+│   └── db.py                  # SQLite attempt history
+├── benchmarks/
+│   └── problems.jsonl         # Problem dataset (10 entries)
+├── tests/
+│   ├── __init__.py
+│   └── test_lean_runner.py    # Unit tests (7 passing)
+├── .venv/                     # Python virtualenv
+├── requirements.txt
+└── README.md
+.lake/\n__pycache__/\n*.pyc\nproof_forge.db\nlake-manifest.json\nbuild/\n.venv/\n
